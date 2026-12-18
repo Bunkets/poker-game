@@ -1,6 +1,6 @@
 <div align="center">
 
-# ♠️ ♥️ Texas Hold'em ♦️ ♣️
+# Texas Hold'em 
 
 **No-limit poker against three bots with very different personalities.**
 
