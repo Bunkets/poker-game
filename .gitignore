@@ -1,0 +1,17 @@
+# Build output
+target/
+out/
+*.class
+*.zip
+
+# IDE / OS
+.idea/
+*.iml
+.DS_Store
+
+# Local save games
+saves/
+
+# Course paperwork, kept local
+README.txt
+HOMEWORK.md
