@@ -15,7 +15,7 @@
 
 ---
 
-## 🃏 The game
+## The game
 
 Everyone sits down with **1,000 chips**. Blinds are **10/20**. Win every chip and you win the game; run out and you're done.
 
@@ -24,15 +24,15 @@ Everyone sits down with **1,000 chips**. Blinds are **10/20**. Win every chip an
 - **Live hand log** showing every move at the table
 - **Hidden bot cards** until showdown
 
-## 🤖 Meet the table
+## Meet the table
 
 | Seat | Style | How they play |
 |:--|:--|:--|
-| **Tight Tina** | 🧊 Careful | Waits for pairs, high cards or a suited ace. Bets when she has a real hand. |
-| **Aggro Al** | 🔥 Aggressive | Raises often, bets the whole pot, and bluffs about 30% of the time when checked to. |
-| **Tight Ted** | 🧊 Careful | Same strategy as Tina. If he's raising, take the hint. |
+| **Tight Tina** | Careful | Waits for pairs, high cards or a suited ace. Bets when she has a real hand. |
+| **Aggro Al** | Aggressive | Raises often, bets the whole pot, and bluffs about 30% of the time when checked to. |
+| **Tight Ted** | Careful | Same strategy as Tina. If he's raising, take the hint. |
 
-## 🚀 Quick start
+## Quick start
 
 You need **JDK 17+** and **Maven**.
 
@@ -56,7 +56,7 @@ java -cp out org.cis1200.Game
 
 </details>
 
-## 🎮 Controls
+## Controls
 
 | Button | What it does |
 |:--|:--|
@@ -89,7 +89,7 @@ Moves that aren't legal right now are greyed out.
 
 </details>
 
-## 🧩 How it works
+## How it works
 
 The rules live in a model with no GUI code, so every part of the game can be tested without opening a window.
 
@@ -111,7 +111,7 @@ flowchart LR
 - **Hand evaluation.** With seven cards, the evaluator scores all 21 five-card combinations and keeps the best.
 - **Safe loading.** Save files are checked for 52 unique cards, a constant 4,000 chips and a hand that could really happen. Bad files show an error instead of crashing.
 
-## 🧪 Tests
+## Tests
 
 ```bash
 mvn test
